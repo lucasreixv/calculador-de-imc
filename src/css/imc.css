@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-image:url("./../assets/wallpaper.jpg");
+}
+
+.calculadora {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: rgb(228, 156, 200);
+    box-shadow: 0 4px 15px rgba(151, 103, 132, 0.15);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+    color: #fff9f9;
+}
+
+.campo {
+    margin-bottom: 18px;
+    color:aliceblue;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffb0f8;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input[readonly] {
+    background-color: #eee;
+}
+
+.opcoes-sexo {
+    display: flex;
+    gap: 20px;
+}
+
+.opcoes-sexo label {
+    font-weight: normal;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: rgb(251, 222, 255);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.calcular {
+    background-color: rgb(233, 87, 201);
+}
+
+.calcular:hover {
+    background-color: rgb(241, 123, 216);
+}
+
+.limpar {
+    background-color: rgb(109, 40, 122);
+}
+
+.limpar:hover {
+    background-color: rgb(158, 73, 175);
+}
+
+#mensagem {
+    min-height: 24px;
+    text-align: center;
+    font-weight: bold;
+    color: #813d7c;
+}
